@@ -1,0 +1,25 @@
+{
+  "site": "정원누리스테이",
+  "baseUrl": "https://jungwon9563.github.io/jungwon-stay/",
+  "updated": "2026-12-21",
+  "posts": [
+    {
+      "slug": "dmc-two-room-short-term-stay",
+      "path": "blog/dmc-two-room-short-term-stay.html",
+      "title": "상암 DMC 출장·이사 임시거주, 북가좌동 풀옵션 투룸 단기임대 체크리스트",
+      "category": "단기임대 가이드",
+      "date": "2026-12-21",
+      "excerpt": "상암 DMC 근처에서 일정 기간 머물 집을 찾을 때 꼭 확인해야 할 7가지 체크리스트와 DMC역 도보 8~10분 거리, 전용 약 14평(46m²) 방 2개 투룸 단기임대 정원누리스테이의 실제 정보를 함께 정리했습니다.",
+      "image": "images/jeongwon-stay-1.jpg",
+      "imageAlt": "호텔식 침구와 오로라 무드 조명이 있는 정원누리스테이 침실",
+      "tags": [
+        "상암 DMC 단기임대",
+        "북가좌동 단기임대",
+        "DMC역 단기임대",
+        "북가좌동 풀옵션 투룸",
+        "이사 임시거주",
+        "출장 임시거주"
+      ]
+    }
+  ]
+}
