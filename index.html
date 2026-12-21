@@ -149,14 +149,14 @@
   <style>
     /* ================= 기본 설정 ================= */
     :root {
-      --ivory: #faf7f1;
-      --ivory-deep: #f2ece1;
-      --paper: #fffdf9;
-      --ink: #23231f;
-      --ink-soft: #4a473f;
-      --muted: #6d675c;
-      --line: #e5ded1;
-      --line-strong: #d6cbb7;
+      --ivory: #f4faf6;
+      --ivory-deep: #e8f4ed;
+      --paper: #ffffff;
+      --ink: #16261e;
+      --ink-soft: #33473c;
+      --muted: #52685c;
+      --line: #d6e8dd;
+      --line-strong: #b3d3c2;
       --green-950: #1b4332;
       --green-900: #23553f;
       --green-800: #2d6a4f;
@@ -164,14 +164,17 @@
       --green-100: #eaf5ee;
       --green-200: #d8efe1;
       --navy: #1c2c40;
-      --gold: #b0864a;
-      --gold-soft: #f0e4ce;
-      --terracotta: #d16247;
-      --terracotta-soft: #fdf0e8;
-      --terracotta-border: #f4d6c5;
-      --terracotta-ink: #9e422b;
-      --peach-glow: rgba(224, 122, 95, 0.10);
-      --peach-gold: #f6c7b3;
+      --mint-soft: #d9f5e8;
+      --emerald: #0f8f6b;
+      --lemon: #ffe838;
+      --lemon-bright: #fff04d;
+      --pink: #ff5e8a;
+      --pink-tint: #ffeaf0;
+      --pink-border: #ffa6c4;
+      --pink-icon: #ef3b73;
+      --pink-ink: #c2185b;
+      --pink-light: #ff94b2;
+      --pink-glow: rgba(255, 94, 138, 0.10);
       --radius-lg: 28px;
       --radius-md: 18px;
       --shadow-lg: 0 30px 60px -32px rgba(27, 67, 50, .35);
@@ -211,9 +214,10 @@
     address { font-style: normal; }
 
     :focus-visible {
-      outline: 3px solid var(--gold);
+      outline: 3px solid var(--pink-ink);
       outline-offset: 3px;
       border-radius: 8px;
+      box-shadow: 0 0 0 6px rgba(255, 255, 255, .92);
     }
 
     .skip-link {
@@ -268,7 +272,7 @@
     }
     .btn-ghost:hover { background: #fff; border-color: var(--green-700); }
     .btn-light { background: #fff; color: var(--green-900); }
-    .btn-light:hover { background: var(--gold-soft); }
+    .btn-light:hover { background: var(--lemon); }
     .btn-outline-light {
       background: transparent;
       color: #fff;
@@ -282,7 +286,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(250, 247, 241, .9);
+      background: rgba(244, 250, 246, .9);
       -webkit-backdrop-filter: saturate(1.4) blur(14px);
       backdrop-filter: saturate(1.4) blur(14px);
       border-bottom: 1px solid transparent;
@@ -355,7 +359,7 @@
       white-space: nowrap;
       font-variant-numeric: tabular-nums;
     }
-    .header-phone:hover { color: var(--gold); }
+    .header-phone:hover { color: var(--pink-ink); }
     .menu-toggle {
       display: none;
       width: 46px;
@@ -393,9 +397,9 @@
       overflow: hidden;
       padding: clamp(2.25rem, 4.5vw, 4.25rem) 0 clamp(3.25rem, 6vw, 5rem);
       background:
-        radial-gradient(660px 540px at 96% 104%, var(--peach-glow), transparent 64%),
-        radial-gradient(380px 340px at 84% 90%, var(--peach-glow), transparent 70%),
-        radial-gradient(1100px 560px at 88% -8%, rgba(176, 134, 74, .16), transparent 62%),
+        radial-gradient(660px 540px at 96% 104%, var(--pink-glow), transparent 64%),
+        radial-gradient(380px 340px at 84% 90%, var(--pink-glow), transparent 70%),
+        radial-gradient(1100px 560px at 88% -8%, rgba(255, 232, 56, .22), transparent 62%),
         radial-gradient(900px 520px at -8% 35%, rgba(61, 139, 104, .14), transparent 62%),
         var(--ivory);
     }
@@ -434,7 +438,7 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: var(--terracotta);
+      background: var(--pink);
       flex: none;
     }
     .hero h1 {
@@ -482,9 +486,9 @@
       border-radius: 999px;
     }
     .hero-tags li.tag-warm {
-      color: var(--terracotta-ink);
-      background: var(--terracotta-soft);
-      border-color: var(--terracotta-border);
+      color: var(--pink-ink);
+      background: var(--pink-tint);
+      border-color: var(--pink);
     }
     .hero-actions {
       display: flex;
@@ -504,7 +508,7 @@
       aspect-ratio: 4 / 3;
       border-radius: 34px 34px 34px 110px;
       overflow: hidden;
-      background: #e6dfd2;
+      background: #d9ebe1;
       box-shadow: var(--shadow-lg);
     }
     .hero-photo img {
@@ -521,7 +525,7 @@
       align-items: center;
       gap: .8rem;
       padding: .85rem 1.15rem;
-      background: rgba(255, 253, 249, .96);
+      background: rgba(255, 255, 255, .96);
       border: 1px solid var(--line);
       border-radius: 18px;
       box-shadow: var(--shadow-md);
@@ -534,7 +538,7 @@
       height: 42px;
       border-radius: 12px;
       background: var(--green-800);
-      color: #f3d9a4;
+      color: var(--lemon);
       display: grid;
       place-items: center;
     }
@@ -546,18 +550,18 @@
       right: 22px;
       padding: .65rem 1rem;
       text-align: center;
-      background: var(--green-900);
+      background: var(--green-950);
       color: #fff;
-      border: 1.5px solid rgba(246, 199, 179, .55);
+      border: 1.5px solid var(--lemon);
       border-radius: 16px;
-      box-shadow: var(--shadow-md);
+      box-shadow: var(--shadow-md), 0 0 0 4px rgba(255, 232, 56, .20);
     }
     .hero-stamp strong {
       display: block;
       font-family: var(--font-serif);
       font-size: 1.3rem;
       line-height: 1.15;
-      color: #f3d9a4;
+      color: var(--lemon-bright);
     }
     .hero-stamp span {
       display: block;
@@ -565,7 +569,7 @@
       font-size: .74rem;
       font-weight: 600;
       letter-spacing: .08em;
-      color: var(--peach-gold);
+      color: var(--pink-light);
     }
 
     /* 한눈에 보기 4칸 */
@@ -605,7 +609,7 @@
       font-size: .8rem;
       font-weight: 700;
       letter-spacing: .06em;
-      color: var(--gold);
+      color: var(--pink-ink);
     }
     .fact-value {
       margin: 0;
@@ -630,8 +634,8 @@
     }
     .section-alt {
       background:
-        radial-gradient(900px 460px at 100% 0%, rgba(209, 98, 71, .09), transparent 62%),
-        radial-gradient(760px 420px at 0% 100%, rgba(61, 139, 104, .08), transparent 62%),
+        radial-gradient(900px 460px at 100% 0%, rgba(255, 94, 138, .08), transparent 62%),
+        radial-gradient(760px 420px at 0% 100%, rgba(61, 139, 104, .10), transparent 62%),
         var(--ivory-deep);
     }
     .section-head {
@@ -647,14 +651,14 @@
       font-size: .84rem;
       font-weight: 800;
       letter-spacing: .16em;
-      color: var(--terracotta-ink);
+      color: var(--pink-ink);
     }
     .section-label::after {
       content: "";
       width: 42px;
       height: 1px;
-      background: linear-gradient(90deg, var(--terracotta), var(--gold));
-      opacity: .7;
+      background: linear-gradient(90deg, var(--pink), var(--lemon));
+      opacity: 1;
     }
     .center .section-label { justify-content: center; }
     .section h2 {
@@ -706,7 +710,7 @@
       border: 1px solid var(--line);
       border-radius: 14px;
     }
-    .mini svg { flex: none; color: var(--gold); }
+    .mini svg { flex: none; color: var(--pink-icon); }
     .spec-card {
       background: var(--paper);
       border: 1px solid var(--line);
@@ -723,7 +727,7 @@
       font-size: 1.42rem;
       color: var(--green-900);
     }
-    .spec-card h3 svg { flex: none; color: var(--gold); }
+    .spec-card h3 svg { flex: none; color: var(--pink-icon); }
     .spec-list { margin: 0; }
     .spec-row {
       display: grid;
@@ -763,7 +767,7 @@
       width: 130px;
       height: 130px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(176, 134, 74, .16), transparent 70%);
+      background: radial-gradient(circle, rgba(61, 139, 104, .20), transparent 70%);
       pointer-events: none;
     }
     .feature:hover {
@@ -779,7 +783,7 @@
       margin-bottom: 1.15rem;
       border-radius: 16px;
       background: var(--green-800);
-      color: #f3d9a4;
+      color: var(--lemon);
       box-shadow: 0 12px 22px -12px rgba(27, 67, 50, .75);
     }
     .feature h3 {
@@ -796,15 +800,15 @@
       color: var(--ink-soft);
     }
     .feature--warm::after {
-      background: radial-gradient(circle, rgba(224, 122, 95, .20), transparent 70%);
+      background: radial-gradient(circle, rgba(255, 94, 138, .22), transparent 70%);
     }
     .feature--warm .feature-icon {
-      background: var(--terracotta-soft);
-      color: var(--terracotta);
-      border: 1px solid var(--terracotta-border);
-      box-shadow: 0 12px 22px -14px rgba(209, 98, 71, .6);
+      background: var(--pink-tint);
+      color: var(--pink-icon);
+      border: 1px solid var(--pink);
+      box-shadow: 0 12px 22px -14px rgba(255, 94, 138, .6);
     }
-    .feature--warm:hover { border-color: var(--terracotta-border); }
+    .feature--warm:hover { border-color: var(--pink-border); }
 
     /* ================= 03 사진 ================= */
     .gallery-grid {
@@ -818,7 +822,7 @@
       margin: 0;
       border-radius: 20px;
       overflow: hidden;
-      background: #ddd6ca;
+      background: #d5e7dc;
       box-shadow: 0 16px 34px -26px rgba(27, 67, 50, .6);
     }
     .shot:nth-child(1) { grid-column: span 3; grid-row: span 2; }
@@ -869,7 +873,7 @@
       font-size: .76rem;
       font-weight: 700;
       letter-spacing: .1em;
-      color: #f3d9a4;
+      color: var(--lemon);
     }
     .shot-zoom {
       position: absolute;
@@ -881,7 +885,7 @@
       width: 38px;
       height: 38px;
       border-radius: 50%;
-      background: rgba(255, 253, 249, .94);
+      background: rgba(255, 255, 255, .94);
       color: var(--green-900);
       box-shadow: 0 8px 18px -8px rgba(0, 0, 0, .55);
       pointer-events: none;
@@ -918,7 +922,7 @@
       font-size: 1.45rem;
       color: var(--green-950);
     }
-    .loc-card h3 svg { flex: none; color: var(--gold); }
+    .loc-card h3 svg { flex: none; color: var(--pink-icon); }
     .loc-addr {
       margin: .4rem 0 1rem;
       font-size: 1.1rem;
@@ -998,8 +1002,8 @@
       height: 40px;
       margin-bottom: .8rem;
       border-radius: 12px;
-      background: var(--gold-soft);
-      color: var(--green-800);
+      background: var(--mint-soft);
+      color: var(--emerald);
     }
     .nearby h4 { margin: 0 0 .3rem; font-size: 1.02rem; font-weight: 700; color: var(--green-950); line-height: 1.45; }
     .nearby p { margin: 0; font-size: .92rem; line-height: 1.68; color: var(--muted); }
@@ -1028,7 +1032,7 @@
       font-family: var(--font-serif);
       font-size: 4rem;
       line-height: 1;
-      color: rgba(176, 134, 74, .16);
+      color: rgba(61, 139, 104, .22);
       pointer-events: none;
     }
     .rec-icon {
@@ -1050,15 +1054,15 @@
     }
     .rec-card p { margin: 0; font-size: 1rem; line-height: 1.8; color: var(--ink-soft); }
     .rec-card--warm {
-      border-color: var(--terracotta-border);
-      background: radial-gradient(260px 210px at 0% 100%, var(--terracotta-soft), transparent 78%), var(--paper);
+      border-color: var(--pink-border);
+      background: radial-gradient(260px 210px at 0% 100%, var(--pink-tint), transparent 78%), var(--paper);
     }
     .rec-card--warm .rec-icon {
-      background: var(--terracotta-soft);
-      color: var(--terracotta);
-      border: 1px solid var(--terracotta-border);
+      background: var(--pink-tint);
+      color: var(--pink-icon);
+      border: 1px solid var(--pink);
     }
-    .rec-card--warm .rec-num { color: rgba(209, 98, 71, .22); }
+    .rec-card--warm .rec-num { color: rgba(255, 94, 138, .26); }
 
     /* ================= 06 FAQ ================= */
     .faq-list {
@@ -1147,8 +1151,8 @@
       overflow: hidden;
       padding: clamp(2.25rem, 6vw, 4.5rem);
       text-align: center;
-      color: #f7f1e6;
-      background: linear-gradient(135deg, #23553f 0%, #2d6a4f 62%, #3d8b68 100%);
+      color: #f2fbf5;
+      background: linear-gradient(135deg, #143a2b 0%, #1b4332 45%, #2d6a4f 100%);
       border-radius: 32px;
       box-shadow: var(--shadow-lg);
     }
@@ -1164,18 +1168,18 @@
       height: 420px;
       right: -140px;
       top: -180px;
-      background: radial-gradient(circle, rgba(246, 199, 179, .26), transparent 65%);
+      background: radial-gradient(circle, rgba(255, 232, 56, .22), transparent 65%);
     }
     .contact-card::after {
       width: 360px;
       height: 360px;
       left: -150px;
       bottom: -200px;
-      background: radial-gradient(circle, rgba(224, 122, 95, .20), transparent 65%);
+      background: radial-gradient(circle, rgba(255, 94, 138, .26), transparent 65%);
     }
     .contact-card > * { position: relative; z-index: 1; }
-    .contact-card .section-label { justify-content: center; color: var(--peach-gold); }
-    .contact-card .section-label::after { background: linear-gradient(90deg, var(--peach-gold), rgba(246, 199, 179, .2)); opacity: 1; }
+    .contact-card .section-label { justify-content: center; color: var(--pink-light); }
+    .contact-card .section-label::after { background: linear-gradient(90deg, var(--pink-light), rgba(255, 232, 56, .6)); opacity: 1; }
     .contact-card h2 {
       margin: 0;
       font-family: var(--font-serif);
@@ -1188,7 +1192,7 @@
       margin: 1rem auto 0;
       font-size: 1.08rem;
       line-height: 1.82;
-      color: rgba(247, 241, 230, .93);
+      color: rgba(240, 250, 244, .94);
     }
     .contact-phone {
       display: inline-block;
@@ -1202,7 +1206,7 @@
       font-variant-numeric: tabular-nums;
       transition: color .2s ease;
     }
-    .contact-phone:hover { color: var(--peach-gold); }
+    .contact-phone:hover { color: var(--lemon); }
     .contact-actions {
       display: flex;
       flex-wrap: wrap;
@@ -1214,7 +1218,7 @@
       margin: 2rem auto 0;
       font-size: .99rem;
       line-height: 1.75;
-      color: rgba(247, 241, 230, .93);
+      color: rgba(240, 250, 244, .94);
     }
     .contact-addr strong { color: #fff; }
     .contact-links {
@@ -1296,7 +1300,7 @@
       font-size: 1.02rem;
       line-height: 1.6;
       text-align: center;
-      color: #f3eee4;
+      color: #ecf8f0;
     }
     .lightbox-count {
       position: absolute;
@@ -1308,7 +1312,7 @@
       font-size: .88rem;
       font-weight: 600;
       letter-spacing: .08em;
-      color: #f3eee4;
+      color: #ecf8f0;
       background: rgba(255, 255, 255, .14);
       border-radius: 999px;
       white-space: nowrap;
@@ -1437,7 +1441,7 @@
         bottom: 0;
         z-index: 120;
         padding: .65rem .85rem calc(.65rem + env(safe-area-inset-bottom));
-        background: rgba(255, 253, 249, .96);
+        background: rgba(255, 255, 255, .96);
         border-top: 1px solid var(--line);
         box-shadow: 0 -12px 30px -18px rgba(27, 67, 50, .45);
         -webkit-backdrop-filter: blur(12px);
@@ -1458,7 +1462,7 @@
         box-shadow: 0 12px 22px -14px rgba(27, 67, 50, .85);
         -webkit-tap-highlight-color: transparent;
       }
-      .mobile-bar-call svg { flex: none; color: #f3d9a4; }
+      .mobile-bar-call svg { flex: none; color: var(--lemon); }
       .mobile-bar-call small { display: block; font-size: .76rem; font-weight: 600; line-height: 1.2; opacity: .88; }
       .mobile-bar-call strong { display: block; font-size: 1.16rem; font-weight: 800; line-height: 1.25; letter-spacing: .02em; font-variant-numeric: tabular-nums; }
       .mobile-bar-copy {
@@ -1522,8 +1526,8 @@
       <a class="brand" href="#top" aria-label="정원누리스테이 홈으로">
         <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
           <rect width="48" height="48" rx="14" fill="#2d6a4f"/>
-          <path d="M13 24.5 24 14l11 10.5V34a1.5 1.5 0 0 1-1.5 1.5h-6V27h-7v8.5h-6A1.5 1.5 0 0 1 13 34V24.5Z" fill="none" stroke="#f3d9a4" stroke-width="2.4" stroke-linejoin="round"/>
-          <circle cx="34.5" cy="15.5" r="2.3" fill="#f3d9a4"/>
+          <path d="M13 24.5 24 14l11 10.5V34a1.5 1.5 0 0 1-1.5 1.5h-6V27h-7v8.5h-6A1.5 1.5 0 0 1 13 34V24.5Z" fill="none" stroke="#ffe838" stroke-width="2.4" stroke-linejoin="round"/>
+          <circle cx="34.5" cy="15.5" r="2.3" fill="#ffe838"/>
         </svg>
         <span class="brand-text">
           <span class="brand-ko">정원누리스테이</span>
@@ -2100,8 +2104,8 @@
       <div class="footer-brand">
         <svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
           <rect width="48" height="48" rx="14" fill="#2d6a4f"/>
-          <path d="M13 24.5 24 14l11 10.5V34a1.5 1.5 0 0 1-1.5 1.5h-6V27h-7v8.5h-6A1.5 1.5 0 0 1 13 34V24.5Z" fill="none" stroke="#f3d9a4" stroke-width="2.4" stroke-linejoin="round"/>
-          <circle cx="34.5" cy="15.5" r="2.3" fill="#f3d9a4"/>
+          <path d="M13 24.5 24 14l11 10.5V34a1.5 1.5 0 0 1-1.5 1.5h-6V27h-7v8.5h-6A1.5 1.5 0 0 1 13 34V24.5Z" fill="none" stroke="#ffe838" stroke-width="2.4" stroke-linejoin="round"/>
+          <circle cx="34.5" cy="15.5" r="2.3" fill="#ffe838"/>
         </svg>
         정원누리스테이
       </div>
