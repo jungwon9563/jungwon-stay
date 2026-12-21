@@ -824,7 +824,7 @@
     /* ================= 03 사진 ================= */
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
+      grid-template-columns: repeat(12, minmax(0, 1fr));
       grid-auto-rows: 200px;
       gap: 1rem;
     }
@@ -836,9 +836,9 @@
       background: #d5e7dc;
       box-shadow: 0 16px 34px -26px rgba(27, 67, 50, .6);
     }
-    .shot:nth-child(1) { grid-column: span 3; grid-row: span 2; }
-    .shot:nth-child(2), .shot:nth-child(3) { grid-column: span 3; }
-    .shot:nth-child(n + 4) { grid-column: span 2; }
+    .shot:nth-child(1) { grid-column: span 6; grid-row: span 2; }
+    .shot:nth-child(2), .shot:nth-child(3) { grid-column: span 6; }
+    .shot:nth-child(n + 4) { grid-column: span 3; }
     .shot-btn {
       display: block;
       width: 100%;
@@ -1901,27 +1901,37 @@
 
         <div class="gallery-grid stagger">
           <figure class="shot reveal">
-            <button class="shot-btn" type="button" data-gallery="0" aria-label="사진 크게 보기: 밝은 침실 — 호텔식 침구와 오로라 무드 조명">
-              <img src="./images/jeongwon-stay-1.jpg" width="1440" height="960" loading="lazy" alt="호텔식 침구를 갖춘 침실. 책상과 민트색 의자, TV, 오로라 무드 조명이 보임">
+            <button class="shot-btn" type="button" data-gallery="0" aria-label="사진 크게 보기: 옥상 — 탁 트인 전망과 저녁 무드 파라솔·테이블">
+              <img src="./images/jeongwon-stay-rooftop-evening.jpg" width="1440" height="1057" loading="lazy" alt="해 질 무렵 도시 전경이 탁 트인 옥상. 대형 파라솔과 야외 테이블·의자, 인조 잔디 바닥과 은은한 조명이 보임">
               <span class="shot-zoom" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
               </span>
             </button>
-            <figcaption class="shot-cap"><small>침실</small> 밝은 침실 — 호텔식 침구와 오로라 무드 조명</figcaption>
+            <figcaption class="shot-cap"><small>옥상</small> 탁 트인 전망 · 저녁 무드 옥상 파라솔 &amp; 테이블</figcaption>
           </figure>
 
           <figure class="shot reveal">
-            <button class="shot-btn" type="button" data-gallery="1" aria-label="사진 크게 보기: 오로라 무드 조명이 퍼지는 저녁 침실">
-              <img src="./images/jeongwon-stay-2.jpg" width="1440" height="960" loading="lazy" alt="천장에 오로라빛 무드 조명이 퍼지는 저녁 침실. 침대와 쇼파, TV가 보임">
+            <button class="shot-btn" type="button" data-gallery="1" aria-label="사진 크게 보기: 침실 — 밝은 침실, 호텔식 침구와 책상·TV">
+              <img src="./images/jeongwon-stay-1.jpg" width="1440" height="960" loading="lazy" alt="호텔식 흰 침구를 갖춘 밝은 침실. 책상과 민트색 의자, TV 스탠드가 보임">
               <span class="shot-zoom" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
               </span>
             </button>
-            <figcaption class="shot-cap"><small>무드 조명</small> 오로라 무드 조명이 퍼지는 저녁 침실</figcaption>
+            <figcaption class="shot-cap"><small>침실</small> 밝은 침실 — 호텔식 침구와 책상·TV</figcaption>
           </figure>
 
           <figure class="shot reveal">
-            <button class="shot-btn" type="button" data-gallery="2" aria-label="사진 크게 보기: 방 2 — 침대와 소파, 벽걸이 에어컨">
+            <button class="shot-btn" type="button" data-gallery="2" aria-label="사진 크게 보기: 거실·다이닝 — 4인 테이블과 주방이 이어지는 공간">
+              <img src="./images/jeongwon-stay-2.jpg" width="1440" height="960" loading="lazy" alt="화이트 4인 테이블과 의자, 냉장고, 원형 펜던트 조명이 있는 거실·다이닝. 벽걸이 에어컨이 보임">
+              <span class="shot-zoom" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </button>
+            <figcaption class="shot-cap"><small>거실 · 다이닝</small> 4인 테이블과 주방이 이어지는 거실</figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <button class="shot-btn" type="button" data-gallery="3" aria-label="사진 크게 보기: 방 2 — 침대와 소파, 벽걸이 에어컨">
               <img src="./images/jeongwon-stay-3.jpg" width="1440" height="960" loading="lazy" alt="침대와 털소재 소파, 벽걸이 에어컨과 작은 테이블 조명이 있는 방 2">
               <span class="shot-zoom" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
@@ -1931,35 +1941,36 @@
           </figure>
 
           <figure class="shot reveal">
-            <button class="shot-btn" type="button" data-gallery="3" aria-label="사진 크게 보기: 침실 전경 — 책상·TV·쇼파까지 갖춘 풀옵션">
-              <img src="./images/jeongwon-stay-4.jpg" width="1440" height="960" loading="lazy" alt="책상과 TV, 쇼파, 침대가 함께 놓인 침실 전경">
+            <button class="shot-btn" type="button" data-gallery="4" aria-label="사진 크게 보기: 주방 — 풀옵션 가전과 수납">
+              <img src="./images/jeongwon-stay-4.jpg" width="1440" height="960" loading="lazy" alt="냉장고와 수납장, 싱크대, 조리대와 전자레인지가 놓인 주방">
               <span class="shot-zoom" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
               </span>
             </button>
-            <figcaption class="shot-cap"><small>침실 전경</small> 책상·TV·쇼파까지 갖춘 풀옵션 침실</figcaption>
+            <figcaption class="shot-cap"><small>주방</small> 풀옵션 가전과 수납이 갖춰진 주방</figcaption>
           </figure>
 
           <figure class="shot reveal">
-            <button class="shot-btn" type="button" data-gallery="4" aria-label="사진 크게 보기: 옥상 — 파라솔과 테이블이 있는 야외 공간">
-              <img src="./images/jeongwon-stay-5.jpg" width="836" height="627" loading="lazy" alt="파라솔과 야외 테이블, 의자, 조명이 있는 저녁 옥상">
+            <button class="shot-btn" type="button" data-gallery="5" aria-label="사진 크게 보기: 현관·주방 — 중문에서 주방으로 이어지는 공간">
+              <img src="./images/jeongwon-stay-5.jpg" width="1440" height="960" loading="lazy" alt="짙은 네이비색 중문과 현관 조명, 안쪽으로 냉장고와 주방이 보이는 현관">
               <span class="shot-zoom" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
               </span>
             </button>
-            <figcaption class="shot-cap"><small>옥상</small> 파라솔과 테이블이 있는 야외 공간 (자유 이용)</figcaption>
+            <figcaption class="shot-cap"><small>현관 · 주방</small> 중문에서 주방으로 이어지는 공간</figcaption>
           </figure>
 
           <figure class="shot reveal">
-            <button class="shot-btn" type="button" data-gallery="5" aria-label="사진 크게 보기: 현관 — 신발장·전신 거울과 이어지는 주방">
-              <img src="./images/jeongwon-stay-6.jpg" width="1440" height="960" loading="lazy" alt="신발장과 전신 거울이 있는 현관, 안쪽으로 냉장고와 주방이 보임">
+            <button class="shot-btn" type="button" data-gallery="6" aria-label="사진 크게 보기: 침실 — 패턴 호텔식 침구와 책상·TV">
+              <img src="./images/jeongwon-stay-6.jpg" width="1440" height="960" loading="lazy" alt="무늬 있는 호텔식 침구와 책상, 민트색 의자, TV 스탠드가 있는 침실">
               <span class="shot-zoom" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
               </span>
             </button>
-            <figcaption class="shot-cap"><small>현관 · 주방</small> 신발장·전신 거울과 이어지는 주방</figcaption>
+            <figcaption class="shot-cap"><small>침실</small> 패턴 호텔식 침구와 책상·TV</figcaption>
           </figure>
         </div>
+
         <p class="gallery-note">사진에 보이는 가전·가구는 실제 공간의 모습입니다.</p>
       </div>
     </section>
