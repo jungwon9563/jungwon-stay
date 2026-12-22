@@ -669,7 +669,8 @@ address { font-style: normal; }
 .post-body h3 + .check-list { margin-top: .9rem; }
 .post-body ul.check-list { margin-bottom: 0; }
 .post-body ol.check-list { margin-bottom: 0; }
-.post-body table + p { margin-top: 1.1rem; }
+.post-body table + p,
+.table-wrap + p { margin-top: 1.1rem; }
 
 /* 본문 사진 */
 .post-figures {
