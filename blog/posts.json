@@ -1,8 +1,28 @@
 {
   "site": "정원누리스테이",
   "baseUrl": "https://jungwon9563.github.io/jungwon-stay/",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "posts": [
+    {
+      "slug": "bukgajwa-family-neighborhood-guide",
+      "path": "blog/bukgajwa-family-neighborhood-guide.html",
+      "title": "아이와 함께하는 북가좌동 생활권 가이드 — 불광천 산책·장보기·DMC역 이동",
+      "category": "가족 생활권 가이드",
+      "date": "2026-12-23",
+      "excerpt": "이사·인테리어 기간 아이와 함께 북가좌동에서 지낼 때 필요한 생활 정보를 정리했습니다. 불광천길 산책, 홈플러스익스프레스 북가좌점·이마트 수색점 장보기, DMC역 도보 약 8~10분 이동, 방 2개 투룸 활용과 준비물 체크리스트까지 담았습니다.",
+      "image": "images/jeongwon-stay-3.jpg",
+      "imageAlt": "침대와 털소재 소파, 벽걸이 에어컨과 작은 테이블 조명이 있는 정원누리스테이 방 2",
+      "tags": [
+        "북가좌동 단기임대",
+        "아이와 단기임대",
+        "가족 단기임대",
+        "북가좌동 생활권",
+        "불광천 산책로",
+        "DMC역 단기임대",
+        "상암 단기임대",
+        "북가좌동 풀옵션 투룸"
+      ]
+    },
     {
       "slug": "family-move-date-gap-guide",
       "path": "blog/family-move-date-gap-guide.html",
