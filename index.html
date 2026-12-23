@@ -841,6 +841,8 @@
     .shot:nth-child(1) { grid-column: span 6; grid-row: span 2; }
     .shot:nth-child(2), .shot:nth-child(3) { grid-column: span 6; }
     .shot:nth-child(n + 4) { grid-column: span 3; }
+    .shot:nth-child(8), .shot:nth-child(13) { grid-column: span 6; }
+    .shot:nth-child(11) { grid-column: span 3; grid-row: span 2; }
     .shot-btn {
       display: block;
       width: 100%;
@@ -1591,6 +1593,7 @@
       .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: auto; }
       .shot:nth-child(n) { grid-column: auto; grid-row: auto; aspect-ratio: 4 / 3; }
       .shot:nth-child(1) { grid-column: span 2; aspect-ratio: 16 / 10; }
+      .shot:nth-child(11) { aspect-ratio: 3 / 4; }
       .shorts-layout { grid-template-columns: 1fr; }
       .shorts-frame { max-width: 340px; }
       .shorts-info { max-width: 640px; margin-inline: auto; }
@@ -1975,7 +1978,7 @@
         <div class="section-head reveal">
           <p class="section-label">03 · 사진</p>
           <h2 id="galleryTitle">사진으로 먼저 둘러보세요</h2>
-          <p class="section-desc">사진을 누르면 크게 볼 수 있습니다. 침실 두 곳과 현관·주방, 그리고 옥상의 모습입니다.</p>
+          <p class="section-desc">사진을 누르면 크게 볼 수 있습니다. 침실 두 곳과 주방·욕실, 수납과 무드등 인테리어, 그리고 옥상까지 실제 공간의 모습입니다.</p>
         </div>
 
         <div class="gallery-grid stagger">
@@ -2048,6 +2051,96 @@
             </button>
             <figcaption class="shot-cap"><small>침실</small> 패턴 호텔식 침구와 책상·TV</figcaption>
           </figure>
+
+          <figure class="shot reveal">
+            <button class="shot-btn" type="button" data-gallery="7" aria-label="사진 크게 보기: 주방 — 가스레인지·싱크·수납">
+              <img src="./images/jeongwon-stay-kitchen-stove.jpg" width="1600" height="1200" loading="lazy" alt="가스레인지와 싱크, 상·하부 수납장, 냉장고가 있는 주방. 꽃무늬 체크 러그가 보임">
+              <span class="shot-zoom" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </button>
+            <figcaption class="shot-cap"><small>주방</small> 가스레인지·싱크·수납까지 갖춘 주방</figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <button class="shot-btn" type="button" data-gallery="8" aria-label="사진 크게 보기: 주방 가전 — 에어프라이어·전자레인지·밥솥·주전자">
+              <img src="./images/jeongwon-stay-kitchen-appliances.jpg" width="1600" height="1200" loading="lazy" alt="전자레인지 위 에어프라이어와 전기밥솥, 전기주전자가 조리대에 놓인 모습">
+              <span class="shot-zoom" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </button>
+            <figcaption class="shot-cap"><small>주방 가전</small> 에어프라이어·전자레인지·밥솥·주전자</figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <button class="shot-btn" type="button" data-gallery="9" aria-label="사진 크게 보기: 주방 수납 — 수저·조리도구가 정리된 서랍">
+              <img src="./images/jeongwon-stay-kitchen-utensils.jpg" width="1600" height="1200" loading="lazy" alt="서랍 안에 수저와 조리도구, 젓가락이 칸별로 정리된 모습">
+              <span class="shot-zoom" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </button>
+            <figcaption class="shot-cap"><small>주방 수납</small> 수저·조리도구가 정리된 서랍</figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <button class="shot-btn" type="button" data-gallery="10" aria-label="사진 크게 보기: 수납 — 옷장과 긴 전신거울, 서랍장">
+              <img src="./images/jeongwon-stay-closet-mirror.jpg" width="1200" height="1600" loading="lazy" alt="행거와 서랍장으로 된 옷장, 아치형 전신거울, 흰 서랍장이 있는 수납 공간">
+              <span class="shot-zoom" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </button>
+            <figcaption class="shot-cap"><small>수납</small> 옷장과 긴 전신거울, 서랍장</figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <button class="shot-btn" type="button" data-gallery="11" aria-label="사진 크게 보기: 욕실 — 세면대·거울장·샤워기">
+              <img src="./images/jeongwon-stay-bathroom.jpg" width="1600" height="1200" loading="lazy" alt="흰 타일 욕실. 세면대와 불 켜진 거울, 거울장, 변기, 샤워기가 보임">
+              <span class="shot-zoom" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </button>
+            <figcaption class="shot-cap"><small>욕실</small> 세면대·거울장·샤워기까지</figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <button class="shot-btn" type="button" data-gallery="12" aria-label="사진 크게 보기: 콘솔 — 부엉이 오브제와 꽃바구니 소품">
+              <img src="./images/jeongwon-stay-console-decor.jpg" width="1600" height="1200" loading="lazy" alt="원목 콘솔 위 부엉이 장식 오브제 두 개와 꽃바구니, 공유기. 벽에는 인터폰이 있음">
+              <span class="shot-zoom" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </button>
+            <figcaption class="shot-cap"><small>콘솔</small> 부엉이 오브제와 꽃바구니 소품</figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <button class="shot-btn" type="button" data-gallery="13" aria-label="사진 크게 보기: 침실 무드등 — 천장 가득 무지개빛 무드등">
+              <img src="./images/jeongwon-stay-bedroom-mood-rainbow.jpg" width="1600" height="1200" loading="lazy" alt="천장에 무지개빛 무드등이 비치는 침실. 꽃무늬 침구와 책상, 거치대 TV가 보임">
+              <span class="shot-zoom" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </button>
+            <figcaption class="shot-cap"><small>침실 무드등</small> 천장 가득 무지개빛 무드등</figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <button class="shot-btn" type="button" data-gallery="14" aria-label="사진 크게 보기: 침실 무드등 — 블루 무드등이 켜진 밤 분위기">
+              <img src="./images/jeongwon-stay-bedroom-mood-blue.jpg" width="1600" height="1200" loading="lazy" alt="천장에 블루 무드등이 켜진 침실. 꽃무늬 침구와 책상, TV가 보임">
+              <span class="shot-zoom" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </button>
+            <figcaption class="shot-cap"><small>침실 무드등</small> 밤에는 블루 무드등으로 차분하게</figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <button class="shot-btn" type="button" data-gallery="15" aria-label="사진 크게 보기: 침실 — 꽃무늬 침구와 벽등, 거치대 TV">
+              <img src="./images/jeongwon-stay-bedroom-floral-tv.jpg" width="1600" height="1200" loading="lazy" alt="꽃무늬 침구와 책상, 벽등, 거치대 TV가 있는 침실. 천장에 무드등 빛이 은은하게 비침">
+              <span class="shot-zoom" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </button>
+            <figcaption class="shot-cap"><small>침실</small> 꽃무늬 침구와 벽등, 거치대 TV</figcaption>
+          </figure>
         </div>
 
         <p class="gallery-note">사진에 보이는 가전·가구는 실제 공간의 모습입니다.</p>
@@ -2059,22 +2152,22 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="section-label">영상 · VIDEO</p>
-          <h2 id="shortsTitle">30초 영상으로 먼저 둘러보세요</h2>
-          <p class="section-desc">DMC 5분 거리, 상암 출장에 맞는 북가좌동 단기임대 투룸. 거실·주방과 침실 두 곳, 그리고 옥상의 저녁 노을까지 짧은 영상에 담았습니다.</p>
+          <h2 id="shortsTitle">1분 영상으로 먼저 둘러보세요</h2>
+          <p class="section-desc">DMC 5분 거리, 상암 출장에 맞는 북가좌동 단기임대 투룸. 거실·주방과 가전, 욕실, 무드등이 켜진 침실 두 곳, 그리고 옥상의 저녁 노을까지 1분 영상에 담았습니다.</p>
         </div>
 
         <div class="shorts-layout">
           <div class="shorts-frame reveal">
-            <video class="shorts-video" controls preload="none" playsinline poster="./assets/shorts/jeongwon-stay-tour-poster.jpg?v=1" width="1080" height="1920" aria-label="정원누리스테이 단기임대 투룸 소개 영상 — 거실·주방, 침실 두 곳, 옥상 저녁 풍경">
-              <source src="./assets/shorts/jeongwon-stay-tour.mp4?v=1" type="video/mp4">
-              브라우저에서 동영상을 재생할 수 없습니다. <a href="./assets/shorts/jeongwon-stay-tour.mp4?v=1">영상 파일 내려받기</a>
+            <video class="shorts-video" controls preload="none" playsinline poster="./assets/shorts/jeongwon-stay-tour-poster.jpg?v=2" width="1080" height="1920" aria-label="정원누리스테이 단기임대 투룸 소개 영상 — 거실·주방, 욕실, 침실 두 곳, 옥상 저녁 풍경">
+              <source src="./assets/shorts/jeongwon-stay-tour.mp4?v=2" type="video/mp4">
+              브라우저에서 동영상을 재생할 수 없습니다. <a href="./assets/shorts/jeongwon-stay-tour.mp4?v=2">영상 파일 내려받기</a>
             </video>
           </div>
 
           <div class="shorts-info reveal">
             <ul class="shorts-points">
               <li><strong>DMC 5분 거리 · 상암 출장</strong><span>6호선·공항철도·경의중앙선 DMC역이 가까워 상암 출장·파견에 편합니다.</span></li>
-              <li><strong>올리모델링 풀옵션 투룸</strong><span>침실 두 곳과 주방·거실, 가전·가구가 그대로 준비되어 있습니다.</span></li>
+              <li><strong>올리모델링 풀옵션 투룸</strong><span>침실 두 곳과 주방·거실, 욕실, 가전·가구가 그대로 준비되어 있습니다.</span></li>
               <li><strong>옥상 · 불광천 산책로</strong><span>해 질 무렵 옥상에서 저녁 노을과 도시 야경을, 가까운 불광천에서 산책을 즐겨 보세요.</span></li>
               <li><strong>이사·인테리어 기간 임시 거주</strong><span>짧게 지내는 출장·파견, 작업 공간이 필요한 분께 잘 맞습니다.</span></li>
             </ul>
