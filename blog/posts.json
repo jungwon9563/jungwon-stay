@@ -1,8 +1,28 @@
 {
   "site": "정원누리스테이",
   "baseUrl": "https://jungwon9563.github.io/jungwon-stay/",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "posts": [
+    {
+      "slug": "two-room-family-living-flow",
+      "path": "blog/two-room-family-living-flow.html",
+      "title": "방 2개 투룸 가족 생활 동선 — 옷장·주방·욕실·학습 자리 4구역 나누기",
+      "category": "가족 생활 가이드",
+      "date": "2026-12-24",
+      "excerpt": "이사·인테리어 기간 방 2개 투룸에서 가족이 함께 지낼 때, 현관·주방, 욕실, 옷장·수납, 침실·방 2를 4구역으로 나누어 생활 동선을 만드는 방법을 정리했습니다. 시간대별 동선 표와 사진으로 확인한 수납·가전, 입주 첫날 체크리스트까지 담았습니다.",
+      "image": "images/jeongwon-stay-kitchen-stove.jpg",
+      "imageAlt": "가스레인지와 싱크, 상·하부 수납장, 냉장고가 있는 주방. 꽃무늬 체크 러그가 보임",
+      "tags": [
+        "방 2개 투룸",
+        "가족 생활 동선",
+        "가족 단기임대",
+        "이사 임시거주",
+        "인테리어 기간 임시거주",
+        "북가좌동 단기임대",
+        "DMC역 단기임대",
+        "북가좌동 풀옵션 투룸"
+      ]
+    },
     {
       "slug": "bukgajwa-family-neighborhood-guide",
       "path": "blog/bukgajwa-family-neighborhood-guide.html",
