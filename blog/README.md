@@ -15,6 +15,8 @@ blog/
 └── README.md                         이 파일
 ```
 
+저장소 루트의 `rss.xml`은 이 블로그의 RSS 2.0 피드입니다(`https://jungwon9563.github.io/jungwon-stay/rss.xml`). `scripts/build_rss.py`가 `blog/posts.json`을 읽어 만들며, 새 글을 발행한 뒤 `python3 scripts/build_rss.py`로 갱신합니다.
+
 메인 페이지(`../index.html`)의 `07 · 블로그 · 소식` 섹션은 `blog/posts.json`에서 날짜가 가장 최신인 글을 골라 카드로 보여주고, `blog/index.html`은 같은 파일의 모든 글을 최신순으로 보여줍니다.
 자바스크립트가 실행되지 않거나 `posts.json`을 읽지 못하는 환경에서는 각 HTML에 들어 있는 정적 카드가 그대로 표시됩니다.
 
@@ -25,6 +27,7 @@ blog/
 3. 본문(`<div class="post-body">`)과 글 하단 CTA는 그대로 두고 내용만 새로 씁니다. 하단 CTA의 전화번호(`070-7962-2515`)와 메인 링크(`../index.html`)는 유지합니다.
 4. `posts.json`의 `posts` 배열 맨 앞에 새 글 정보를 추가합니다. (`path`는 사이트 루트 기준 `blog/파일이름.html`, `date`는 `YYYY-MM-DD`)
 5. `../sitemap.xml`에 새 글 URL을 추가하고, `../index.html`의 `blogLatest` 기본 카드(정적 폴백)도 새 글로 바꿔 둡니다. (스크립트가 동작하면 `posts.json` 기준으로 자동 표시됩니다.)
+6. 저장소 루트에서 `python3 scripts/build_rss.py`를 실행해 `rss.xml`(RSS 2.0)을 새 글 기준으로 다시 만듭니다.
 
 ## 표현 규칙
 
