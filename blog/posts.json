@@ -1,8 +1,28 @@
 {
   "site": "정원누리스테이",
   "baseUrl": "https://jungwon9563.github.io/jungwon-stay/",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "posts": [
+    {
+      "slug": "temp-stay-packing-storage-guide",
+      "path": "blog/temp-stay-packing-storage-guide.html",
+      "title": "임시거주 가족 짐 정리·보관 가이드 — 14평 투룸, 상자 3종으로 나누는 법",
+      "category": "임시거주 짐 정리 가이드",
+      "date": "2026-12-26",
+      "excerpt": "이사·인테리어 날짜 틈새로 가족이 임시거주를 할 때 짐 정리·보관 방법을 정리했습니다. 이번 주 상자·나중에 열 상자·새 집 직행 상자 3종 분류, 라벨 붙이는 법, 옷장·주방·방 2 등 집 안 보관 자리 6곳, 입주 첫 주 순서와 체크리스트 7가지, DMC역 도보 8~10분 정원누리스테이 정보를 담았습니다.",
+      "image": "images/jeongwon-stay-bedroom-floral-tv.jpg",
+      "imageAlt": "꽃무늬 침구와 책상, 벽등, 거치대 TV가 있는 침실. 천장에 무드등 빛이 은은하게 비침",
+      "tags": [
+        "임시거주 짐 정리",
+        "임시거주 짐 보관",
+        "이사 임시거주",
+        "인테리어 기간 임시거주",
+        "가족 단기임대",
+        "북가좌동 단기임대",
+        "DMC역 단기임대",
+        "북가좌동 풀옵션 투룸"
+      ]
+    },
     {
       "slug": "winter-move-renovation-family-checklist",
       "path": "blog/winter-move-renovation-family-checklist.html",
