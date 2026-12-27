@@ -1,8 +1,28 @@
 {
   "site": "정원누리스테이",
   "baseUrl": "https://jungwon9563.github.io/jungwon-stay/",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "posts": [
+    {
+      "slug": "family-temp-stay-parking-guide",
+      "path": "blog/family-temp-stay-parking-guide.html",
+      "title": "가족 임시거주 주차 가이드 — 무료주차 1대·인근 공영주차장 활용법",
+      "category": "가족 주차 가이드",
+      "date": "2026-12-27",
+      "excerpt": "이사·인테리어 날짜 틈새로 가족이 임시거주를 할 때 차량과 주차를 정리하는 방법을 담았습니다. 무료주차 1대를 어느 차에 쓸지 고르는 기준 4가지, 추가 차량이 있을 때 이용할 수 있는 인근 유료주차장(디지털미디어시티역 주차장·북가좌2동 제1공영주차장) 확인 사항, 이사·장보기·주말 날짜별 차량 운영, DMC역 도보 8~10분·불광천 산책로와 체크리스트 7가지, 정원누리스테이 정보를 담았습니다.",
+      "image": "images/jeongwon-stay-5.jpg",
+      "imageAlt": "짙은 네이비색 현관 중문과 주방, 화이트 4인 테이블이 보이는 정원누리스테이 거실·주방",
+      "tags": [
+        "가족 임시거주 주차",
+        "임시거주 무료주차",
+        "이사 임시거주 차량",
+        "인테리어 기간 임시거주 주차",
+        "가족 단기임대",
+        "북가좌동 단기임대",
+        "DMC역 단기임대",
+        "북가좌동 풀옵션 투룸"
+      ]
+    },
     {
       "slug": "temp-stay-packing-storage-guide",
       "path": "blog/temp-stay-packing-storage-guide.html",
