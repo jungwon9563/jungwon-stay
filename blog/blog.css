@@ -1002,7 +1002,7 @@ address { font-style: normal; }
 
 @media (max-width: 860px) {
   :root { --header-h: 66px; }
-  body { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+  body { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
   .brand-mark { width: 38px; height: 38px; }
   .brand-ko { font-size: 1.24rem; }
   .brand-en { font-size: .62rem; letter-spacing: .12em; }
@@ -1039,7 +1039,7 @@ address { font-style: normal; }
     -webkit-tap-highlight-color: transparent;
   }
   .mobile-bar-call svg { flex: none; color: var(--gold-deep); }
-  .mobile-bar-call small { display: block; font-size: .76rem; font-weight: 600; line-height: 1.2; opacity: 1; color: var(--muted); }
+  .mobile-bar-call small { display: block; font-size: .78rem; font-weight: 700; line-height: 1.25; opacity: 1; color: var(--green-800); }
   .mobile-bar-call strong { display: block; font-size: 1.16rem; font-weight: 800; line-height: 1.25; letter-spacing: .02em; font-variant-numeric: tabular-nums; }
   .mobile-bar-copy {
     flex: none;
