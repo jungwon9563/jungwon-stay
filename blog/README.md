@@ -12,6 +12,7 @@ blog/
 ├── winter-move-renovation-family-checklist.html 다섯 번째 글 (2026-12-25)
 ├── temp-stay-packing-storage-guide.html 여섯 번째 글 (2026-12-26)
 ├── family-temp-stay-parking-guide.html 일곱 번째 글 (2026-12-27)
+├── winter-temp-stay-laundry-kitchen-guide.html 여덟 번째 글 (2026-12-28)
 ├── posts.json                        글 메타데이터 목록 (목록·메인 최신 글의 원본)
 ├── blog.css                          블로그 공통 스타일 (메인 홈페이지와 같은 디자인 토큰)
 └── README.md                         이 파일
