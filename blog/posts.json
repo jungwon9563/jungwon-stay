@@ -1,8 +1,29 @@
 {
   "site": "정원누리스테이",
   "baseUrl": "https://jungwon9563.github.io/jungwon-stay/",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "posts": [
+    {
+      "slug": "bukgajwa-dmc-short-term-stay-faq",
+      "path": "blog/bukgajwa-dmc-short-term-stay-faq.html",
+      "title": "북가좌동·DMC역 단기임대 자주 묻는 질문 12 — 전화 문의 전에 궁금한 것 총정리",
+      "category": "입주 문의 Q&A",
+      "date": "2026-12-30",
+      "excerpt": "북가좌동·DMC역 단기임대 정원누리스테이에 전화 문의 전에 궁금해하시는 질문 12가지를 Q&A로 정리했습니다. 주소와 DMC역 1번 출구 도보 약 8분 경로, 구조·면적, 방 2개 활용, 주방 가전·TV·에어컨·공유기, 주차 1대, 세탁·옥상·생활 규칙, 기간·비용·입주 조건까지 확인된 답과 전화로 확인할 것을 구분해 담았습니다.",
+      "image": "images/jeongwon-stay-3.jpg",
+      "imageAlt": "침대와 털소재 소파, 벽걸이 에어컨과 작은 테이블 조명이 있는 정원누리스테이 방 2",
+      "tags": [
+        "북가좌동 단기임대 자주 묻는 질문",
+        "DMC역 단기임대 FAQ",
+        "단기임대 입주 문의",
+        "단기임대 입주 조건",
+        "가족 단기임대",
+        "북가좌동 단기임대",
+        "DMC역 단기임대",
+        "상암 단기임대",
+        "북가좌동 풀옵션 투룸"
+      ]
+    },
     {
       "slug": "family-temp-stay-hotel-room-comparison",
       "path": "blog/family-temp-stay-hotel-room-comparison.html",
