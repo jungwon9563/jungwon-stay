@@ -15,6 +15,7 @@ blog/
 ├── winter-temp-stay-laundry-kitchen-guide.html 여덟 번째 글 (2026-12-28)
 ├── family-temp-stay-hotel-room-comparison.html 아홉 번째 글 (2026-12-29)
 ├── bukgajwa-dmc-short-term-stay-faq.html 열 번째 글 (2026-12-30)
+├── family-move-gap-situation-checkpoints.html 열한 번째 글 (2026-12-31)
 ├── posts.json                        글 메타데이터 목록 (목록·메인 최신 글의 원본)
 ├── blog.css                          블로그 공통 스타일 (메인 홈페이지와 같은 디자인 토큰)
 └── README.md                         이 파일

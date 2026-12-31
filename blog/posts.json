@@ -1,8 +1,30 @@
 {
   "site": "정원누리스테이",
   "baseUrl": "https://jungwon9563.github.io/jungwon-stay/",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "posts": [
+    {
+      "slug": "family-move-gap-situation-checkpoints",
+      "path": "blog/family-move-gap-situation-checkpoints.html",
+      "title": "이사·인테리어 날짜가 어긋날 때 — 북가좌동·DMC역 단기임대, 가족 상황별 임시거주 체크포인트 6",
+      "category": "상황별 임시거주 가이드",
+      "date": "2026-12-31",
+      "excerpt": "이사·인테리어 날짜가 어긋나 가족 임시거주를 찾을 때, 내 상황이 어디에 해당하는지부터 정리했습니다. 전세 만기 퇴거·공사 지연·가구 입고·잔금 일정·학기 중 이사·부부 일정 겹침 6가지 상황별 체크포인트와 임시거주 시작일·종료일 계산법, 전화 전에 메모할 숫자 5가지, DMC역 1번 출구 도보 약 8분 북가좌동 단기임대 정원누리스테이 정보를 담았습니다.",
+      "image": "images/jeongwon-stay-4.jpg",
+      "imageAlt": "냉장고와 수납장, 싱크대, 조리대와 전자레인지가 놓인 주방",
+      "tags": [
+        "이사 날짜 임시거주",
+        "인테리어 공사 임시거주",
+        "가족 임시거주 체크포인트",
+        "임시거주 기간 계산",
+        "이사 날짜 틈새",
+        "가족 단기임대",
+        "북가좌동 단기임대",
+        "DMC역 단기임대",
+        "상암 단기임대",
+        "북가좌동 풀옵션 투룸"
+      ]
+    },
     {
       "slug": "bukgajwa-dmc-short-term-stay-faq",
       "path": "blog/bukgajwa-dmc-short-term-stay-faq.html",
