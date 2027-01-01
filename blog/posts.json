@@ -1,8 +1,30 @@
 {
   "site": "정원누리스테이",
   "baseUrl": "https://jungwon9563.github.io/jungwon-stay/",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "posts": [
+    {
+      "slug": "family-temp-stay-cost-checklist",
+      "path": "blog/family-temp-stay-cost-checklist.html",
+      "title": "북가좌동·DMC역 단기임대 비용 확인 가이드 — 가족 임시거주, 전화 전에 정리할 항목 8가지",
+      "category": "입주 비용 가이드",
+      "date": "2027-01-01",
+      "excerpt": "가족 임시거주 단기임대 비용을 통화 전에 정리하는 방법을 담았습니다. 이용 요금·보증금·관리비·공과금·주차·청소·연장·납부까지 전화로 확인할 항목 8가지, ‘포함’과 ‘별도’를 가르는 질문법, 두 후보를 같은 기준으로 비교하는 표, 통화 메모지 5칸과 확인된 정원누리스테이 정보(풀옵션 가전·가구, 무료주차 1대, DMC역 1번 출구 도보 약 8분)를 담았습니다. 금액은 안내 자료에 확인되지 않아 전화 070-7962-2515로 안내합니다.",
+      "image": "images/jeongwon-stay-kitchen-appliances.jpg",
+      "imageAlt": "에어프라이어와 전자레인지, 전기밥솥, 전기주전자가 놓인 정원누리스테이 주방",
+      "tags": [
+        "단기임대 비용",
+        "단기임대 관리비",
+        "단기임대 공과금",
+        "단기임대 보증금",
+        "임시거주 비용",
+        "가족 단기임대",
+        "북가좌동 단기임대",
+        "DMC역 단기임대",
+        "상암 단기임대",
+        "북가좌동 풀옵션 투룸"
+      ]
+    },
     {
       "slug": "family-move-gap-situation-checkpoints",
       "path": "blog/family-move-gap-situation-checkpoints.html",
